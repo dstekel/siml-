@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Simlá · Vestidos de fiesta</title>
+  <meta name="description" content="Vestidos de fiesta en talla única. Elige tu modelo y tu tono, y coordina por WhatsApp tu prueba en el showroom o el despacho a domicilio.">
+  <meta name="theme-color" content="#FBF9F6">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23F4EEE7'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' text-anchor='middle' fill='%232B2522'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=boska@300,301,400&f[]=switzer@300,400,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css?v=11">
+</head>
+<body>
+
+  <a class="salto" href="#catalogo">Ir al catálogo</a>
+
+  <p class="franja">Despachos a todo Chile <span aria-hidden="true">·</span> Showroom con cita previa</p>
+
+  <header class="cabecera">
+    <nav class="cabecera__nav" aria-label="Principal">
+      <a href="#catalogo">Catálogo</a>
+      <a href="#showroom" class="solo-escritorio">Showroom</a>
+      <a href="#contacto" class="solo-escritorio">Contacto</a>
+    </nav>
+    <a class="marca" href="#inicio" aria-label="Simlá, inicio">Simlá</a>
+    <div class="cabecera__acciones">
+      <button class="btn-seleccion" type="button" data-abrir="seleccion">
+        Selección <span class="contador" data-contador>0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="inicio">
+
+    <!-- Portada -->
+    <section class="portada">
+      <div class="portada__fotos">
+        <button type="button" class="portada__foto" data-ver="gala" aria-label="Ver vestido Gala">
+          <img src="fotos/Atenea_frente_real_zoom.jpeg" alt="Vestido Gala en vino, de frente" width="1336" height="2004">
+          <span>Gala · Frente</span>
+        </button>
+        <button type="button" class="portada__foto" data-ver="gala" aria-label="Ver vestido Gala">
+          <img src="fotos/Atenea_espalda_real_zoom.jpeg" alt="Vestido Gala en vino, de espalda" width="1336" height="2004">
+          <span>Gala · Espalda</span>
+        </button>
+      </div>
+      <div class="portada__texto">
+        <p class="sobre">Colección de fiesta</p>
+        <h1>Vestidos de fiesta</h1>
+        <p class="portada__bajada">Elige el tuyo y coordinamos por WhatsApp el envío a tu casa o tu prueba en el showroom.</p>
+        <div class="portada__botones">
+          <a class="btn btn--lleno" href="#catalogo">Ver catálogo</a>
+          <button class="btn btn--linea btn--whatsapp" type="button" data-coordinar>Reservar por WhatsApp</button>
+        </div>
+        <p class="portada__servicios">Despachos a todo Chile <span aria-hidden="true">·</span> Showroom con cita previa</p>
+      </div>
+    </section>
+
+    <!-- Catálogo -->
+    <section class="catalogo" id="catalogo" aria-labelledby="t-catalogo">
+      <header class="titulo">
+        <h2 id="t-catalogo">La colección</h2>
+        <p class="titulo__nota">Talla única</p>
+      </header>
+      <div class="catalogo__grilla" data-catalogo></div>
+      <p class="catalogo__aviso">Precios en pesos chilenos. La disponibilidad de cada tono se confirma por WhatsApp.</p>
+    </section>
+
+    <!-- Complemento: capa de gasa -->
+    <section class="doble doble--capa" id="complementos" aria-labelledby="t-capa">
+      <figure class="doble__foto capa__fotos">
+        <button type="button" class="doble__ver capa__principal" data-ver="capa" data-tono="marino" aria-label="Ver la capa de gasa en azul marino, con el vestido Alba">
+          <img src="fotos/Capa_azul_marino.jpeg" alt="Capa de gasa azul marino sobre los hombros, con un vestido largo azul marino" loading="lazy" width="1024" height="1280">
+        </button>
+        <button type="button" class="doble__ver" data-ver="capa" data-tono="vino" aria-label="Ver la capa de gasa en vino, sobre los hombros">
+          <img src="fotos/Capa_vino.jpeg" alt="Capa de gasa vino puesta sobre los hombros, con un vestido chocolate" loading="lazy" width="846" height="1057">
+        </button>
+        <button type="button" class="doble__ver" data-ver="capa" data-tono="turquesa" aria-label="Ver la capa de gasa en turquesa, anudada al cuello">
+          <img src="fotos/Capa_turquesa.jpeg" alt="Capa de gasa turquesa anudada al cuello y cayendo por la espalda" loading="lazy" width="894" height="1117">
+        </button>
+      </figure>
+      <div class="doble__texto">
+        <p class="sobre">Complementa tu look</p>
+        <h2 id="t-capa">Capa <em>de gasa</em></h2>
+        <p>Liviana y sofisticada. Se lleva sobre los hombros o anudada al cuello, y combina con todos los vestidos de la colección.</p>
+        <p class="doble__precio">$24.990</p>
+        <div class="doble__tonos">
+          <p data-cuenta-de="capa"></p>
+          <div class="cuadraditos" data-tonos-de="capa"></div>
+        </div>
+        <button class="btn btn--lleno" type="button" data-ver="capa">Ver capa</button>
+      </div>
+    </section>
+
+    <!-- Cómo funciona -->
+    <section class="pasos" id="como" aria-labelledby="t-pasos">
+      <header class="titulo">
+        <p class="sobre">Cómo funciona</p>
+        <h2 id="t-pasos">Del catálogo <em>a tu fiesta</em></h2>
+      </header>
+      <ol class="pasos__lista">
+        <li>
+          <span class="pasos__num">01</span>
+          <h3>Elige tu vestido</h3>
+          <p>Mira los modelos, abre la vista rápida y guarda en tu selección el vestido y el tono que te gustan.</p>
+        </li>
+        <li>
+          <span class="pasos__num">02</span>
+          <h3>Escríbenos</h3>
+          <p>Tu selección se convierte en un mensaje de WhatsApp listo para enviar. Ahí confirmamos el tono, el precio y los métodos de pago.</p>
+        </li>
+        <li>
+          <span class="pasos__num">03</span>
+          <h3>Envío o prueba</h3>
+          <p>Recíbelo directo en tu casa, en Santiago o en cualquier parte de Chile, o ven a probártelo al showroom con cita previa.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Showroom y despacho -->
+    <section class="doble" id="showroom" aria-labelledby="t-showroom">
+      <figure class="doble__foto"><img src="fotos/Dalia_tres_cuartos_real.jpeg" alt="Vestido Laila en azul marino" loading="lazy" width="1336" height="2004"></figure>
+      <div class="doble__texto">
+        <p class="sobre">Showroom con cita previa</p>
+        <h2 id="t-showroom">Coordina tu <em>prueba de vestido</em></h2>
+        <p>Agenda tu hora por WhatsApp. Atendemos solo con cita previa.</p>
+        <dl class="datos">
+          <div><dt>Dirección</dt><dd>Por confirmar</dd></div>
+          <div><dt>Horarios</dt><dd>Por confirmar</dd></div>
+        </dl>
+        <button class="btn btn--lleno" type="button" data-coordinar="prueba">Coordinar mi prueba</button>
+      </div>
+    </section>
+
+    <section class="doble doble--inversa" aria-labelledby="t-despacho">
+      <figure class="doble__foto"><img src="fotos/Lily_espalda_real.jpeg" alt="Vestido Alba en verde, de espalda" loading="lazy" width="1336" height="2004"></figure>
+      <div class="doble__texto">
+        <p class="sobre">Despachos a todo Chile</p>
+        <h2 id="t-despacho">Recíbelo <em>en tu casa</em></h2>
+        <p>Cuéntanos qué vestido y qué tono quieres, y coordinamos por WhatsApp el envío y los métodos de pago.</p>
+        <button class="btn btn--linea" type="button" data-coordinar="envio">Pedir con despacho</button>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="contacto" id="contacto" aria-labelledby="t-contacto">
+      <header class="titulo">
+        <p class="sobre">Contacto</p>
+        <h2 id="t-contacto">Hablemos <em>por WhatsApp</em></h2>
+      </header>
+      <div class="contacto__numeros">
+        <a class="contacto__tel" href="https://wa.me/56988956676" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp al +56 9 8895 6676">+56 9 8895 6676</a>
+        <p class="contacto__nota">Toca el número para escribirnos por WhatsApp</p>
+      </div>
+      <ul class="contacto__lista">
+        <li>
+          <span class="contacto__eti">Showroom</span>
+          <span class="contacto__dato">Solo con cita previa</span>
+          <span class="contacto__nota">Dirección por confirmar</span>
+          <button class="enlace" type="button" data-coordinar="prueba">Coordinar mi prueba</button>
+        </li>
+        <li>
+          <span class="contacto__eti">Horarios</span>
+          <span class="contacto__dato">Por confirmar</span>
+          <span class="contacto__nota">Las citas se agendan por WhatsApp</span>
+          <a class="enlace" href="#como">Cómo funciona</a>
+        </li>
+        <li>
+          <span class="contacto__eti">Despachos</span>
+          <span class="contacto__dato">A todo Chile</span>
+          <span class="contacto__nota">Costo y plazo al coordinar por WhatsApp</span>
+          <button class="enlace" type="button" data-coordinar="envio">Pedir con despacho</button>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p class="marca marca--pie" aria-hidden="true">Simlá</p>
+    <nav aria-label="Pie">
+      <a href="#catalogo">Catálogo</a>
+      <a href="#showroom">Showroom</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <p class="pie__nota">Vestidos de fiesta · Talla única · Chile</p>
+  </footer>
+
+  <!-- Barra fija (celular) y acceso a WhatsApp (escritorio) -->
+  <div class="barra" data-barra>
+    <button class="barra__sel" type="button" data-abrir="seleccion">Selección <span class="contador" data-contador>0</span></button>
+    <button class="barra__wa btn btn--lleno btn--whatsapp" type="button" data-coordinar>Reservar por WhatsApp</button>
+  </div>
+
+  <!-- Capas -->
+  <div class="velo" data-velo hidden></div>
+
+  <aside class="hoja hoja--vista" data-panel="vista" role="dialog" aria-modal="true" aria-label="Vista rápida" hidden tabindex="-1"></aside>
+  <aside class="hoja hoja--seleccion" data-panel="seleccion" role="dialog" aria-modal="true" aria-label="Mi selección" hidden tabindex="-1"></aside>
+  <div class="mensaje" data-panel="mensaje" role="dialog" aria-modal="true" aria-label="Mensaje de WhatsApp" hidden tabindex="-1"></div>
+  <div class="lupa" data-lupa hidden><img alt=""><button type="button" class="lupa__cerrar">Cerrar</button></div>
+
+  <div class="aviso" data-aviso role="status" aria-live="polite"></div>
+
+  <script src="js/app.js?v=16"></script>
+</body>
+</html>
