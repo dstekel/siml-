@@ -8,6 +8,7 @@
   // true muestra la etiqueta "Foto provisoria" sobre cada imagen. Las 8 fotos actuales son de estudio (generadas a partir de las fichas de Canva).
   const FOTOS_PROVISORIAS = false;
   const TIENDA = 'Simlá';
+  const WHATSAPP = '56982772980'; // número de WhatsApp Business, sin + ni espacios
 
   // Carta de colores leída de los cuadraditos de las fichas de Canva (los nombres son una propuesta).
   const TONOS = {
@@ -376,6 +377,10 @@
     return `Hola, quiero coordinar:\n\n${lineas}\n\n¿Me confirman disponibilidad?`;
   }
 
+  function linkWhatsApp() {
+    return `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(textoMensaje())}`;
+  }
+
   function pintarMensaje() {
     const vacia = !seleccion.length;
     paneles.mensaje.innerHTML = `
@@ -388,13 +393,13 @@
         <button type="button" data-modo-general="envio" aria-pressed="${modoGeneral === 'envio'}">Despacho a domicilio</button>
       </div>` : ''}
       <div class="chat">
-        <p class="chat__para">Para: ${TIENDA} · WhatsApp +56 9 8895 6676</p>
+        <p class="chat__para">Para: ${TIENDA} · WhatsApp +56 9 8277 2980</p>
         <p class="chat__burbuja" data-texto>${esc(textoMensaje())}</p>
       </div>
       <div class="mensaje__pie">
-        <p class="mensaje__nota">Copia el mensaje y envíalo por WhatsApp al +56 9 8895 6676.</p>
+        <p class="mensaje__nota">Se abrirá WhatsApp con este mensaje ya escrito. Solo tienes que tocar enviar.</p>
         <div class="mensaje__botones">
-          <button type="button" class="btn btn--lleno" data-copiar>Copiar mensaje</button>
+          <a class="btn btn--lleno btn--whatsapp" href="${linkWhatsApp()}" target="_blank" rel="noopener">Enviar por WhatsApp</a>
           <button type="button" class="btn btn--linea" data-cerrar>Cerrar</button>
         </div>
       </div>`;
