@@ -149,6 +149,19 @@ em { font-style: italic; }
 .cuadraditos { display: flex; flex-wrap: wrap; gap: 5px; }
 .cuadradito { width: 12px; height: 12px; background: var(--c); flex: none; border-radius: 1px; box-shadow: inset 0 0 0 1px rgba(43, 37, 34, .14); transition: transform .25s var(--suave); }
 .cuadradito.es-foto { outline: 1px solid var(--tinta); outline-offset: 2px; }
+/* Celular: un vestido por fila, foto grande y datos centrados */
+@media (max-width: 819px) {
+  .catalogo__grilla { grid-template-columns: minmax(0, 1fr); gap: 44px; padding: 0 var(--margen); max-width: 480px; margin: 0 auto; }
+  .ficha__datos { justify-items: center; text-align: center; padding-top: 14px; }
+  .ficha__linea { flex-direction: column; align-items: center; gap: 4px; }
+  .ficha__nombre { font-size: 24px; }
+  .ficha__nombre button { text-align: center; }
+  .ficha__tonos { justify-items: center; }
+  .cuadraditos { justify-content: center; }
+}
+@media (min-width: 560px) and (max-width: 819px) {
+  .catalogo__grilla { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: none; gap: 40px 16px; }
+}
 .catalogo__aviso { text-align: center; font-size: 12.5px; color: var(--gris); padding: 0 var(--margen); margin-top: clamp(36px, 5vw, 60px); }
 
 .provisoria { position: absolute; right: 8px; top: 8px; z-index: 2; background: rgba(251, 249, 246, .9); color: var(--texto); font-size: 10px; padding: 3px 8px; border-radius: 999px; }
